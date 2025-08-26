@@ -9,6 +9,8 @@ export interface UserData {
 
 export interface UserProfile extends UserData {
     login: string,
+    firstName: string,
+    lastName: string,
     roles: string[],
 }
 
